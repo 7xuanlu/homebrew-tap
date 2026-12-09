@@ -1,9 +1,9 @@
 class WenlanMcp < Formula
   desc "MCP server for Wenlan: docs, skills and rules your AI tools keep current"
   homepage "https://github.com/wenlan-app/wenlan"
-  version "0.23.0"
-  url "https://github.com/wenlan-app/wenlan/releases/download/v0.23.0/wenlan-mcp-darwin-arm64.tar.gz"
-  sha256 "d6fc6bbeaf894cce4a3eca3f967633c96e683b13a01a64259fefd37c704cf757"
+  version "0.23.1"
+  url "https://github.com/wenlan-app/wenlan/releases/download/v0.23.1/wenlan-mcp-darwin-arm64.tar.gz"
+  sha256 "ac74db9ec5d06ba4ed51d2e850cd02dc922224d03335a4005d553dd876d76883"
   license "Apache-2.0"
 
   livecheck do
