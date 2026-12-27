@@ -1,9 +1,9 @@
 class Wenlan < Formula
-  desc "Wenlan CLI and daemon: docs, skills and rules your AI tools keep current"
+  desc "Wenlan CLI and daemon: tell one agent, and the others know it"
   homepage "https://github.com/wenlan-app/wenlan"
-  version "0.24.4"
-  url "https://github.com/wenlan-app/wenlan/releases/download/v0.24.4/wenlan-darwin-arm64.tar.gz"
-  sha256 "e7f23b49d07bfa44eb50b9426274237af32d9b99e23a23c80de1a7dc3b8c29e4"
+  version "0.24.5"
+  url "https://github.com/wenlan-app/wenlan/releases/download/v0.24.5/wenlan-darwin-arm64.tar.gz"
+  sha256 "7d470e2893e9234150dd516ff1db993fe4ff5c1cd38189ddbf009f8485dfac7d"
   license "Apache-2.0"
 
   livecheck do
