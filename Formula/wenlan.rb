@@ -1,9 +1,9 @@
 class Wenlan < Formula
   desc "Wenlan CLI and daemon: tell one agent, and the others know it"
   homepage "https://github.com/wenlan-app/wenlan"
-  version "0.24.5"
-  url "https://github.com/wenlan-app/wenlan/releases/download/v0.24.5/wenlan-darwin-arm64.tar.gz"
-  sha256 "7d470e2893e9234150dd516ff1db993fe4ff5c1cd38189ddbf009f8485dfac7d"
+  version "0.24.6"
+  url "https://github.com/wenlan-app/wenlan/releases/download/v0.24.6/wenlan-darwin-arm64.tar.gz"
+  sha256 "5e2008bf6a6520759ac41e458bf9e2645798f0a5bc1ec390d493d7e1b4dfe51d"
   license "Apache-2.0"
 
   livecheck do

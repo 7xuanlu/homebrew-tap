@@ -1,9 +1,9 @@
 class WenlanMcp < Formula
   desc "MCP server for Wenlan: tell one agent, and the others know it"
   homepage "https://github.com/wenlan-app/wenlan"
-  version "0.24.5"
-  url "https://github.com/wenlan-app/wenlan/releases/download/v0.24.5/wenlan-mcp-darwin-arm64.tar.gz"
-  sha256 "437096a0b0baa61a638a4bc7ae6928713f94145a92419a33cb1594754e84c367"
+  version "0.24.6"
+  url "https://github.com/wenlan-app/wenlan/releases/download/v0.24.6/wenlan-mcp-darwin-arm64.tar.gz"
+  sha256 "bb6d9733b0881875da3064037c011373555a56d55e2ce761730e2ff521930dce"
   license "Apache-2.0"
 
   livecheck do
